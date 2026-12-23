@@ -12,14 +12,14 @@ Estudio multimedia dominicano para descargar desde enlaces, convertir, editar y 
 | **Android** | **[Descargar para Android](https://web.bajao.workers.dev/descargar/android)** | Android 8 o más nuevo, de 64 bits, y 1 GB libre |
 | **Sin instalar** | [Abrir Baja’o web](https://web.bajao.workers.dev/app/) | Un navegador, con menos funciones que la app |
 
-Los dos botones bajan siempre [la última versión](#última-versión-360), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
+Los dos botones bajan siempre [la última versión](#última-versión-380), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
 
 ### En Windows
 
 1. Descarga el ZIP, haz clic derecho en él y elige **Extraer todo**.
-2. Abre la carpeta nueva y haz doble clic en el programa.
+2. Abre la carpeta nueva y haz doble clic en `Bajao_Setup.exe`.
 3. Si sale «Windows protegió su PC», pulsa **Más información** y luego **Ejecutar de todas formas**. Sale porque el programa todavía no lleva firma de Windows.
-4. Si te ofrece **Instalar**, púlsalo. No pide permiso de administrador. Si no, espera a que prepare su motor y se abra.
+4. Pulsa **Instalar**. No pide permiso de administrador.
 
 ### En Android
 
@@ -33,12 +33,11 @@ En un Samsung que no deje instalarla, entra en Ajustes, **Seguridad y privacidad
 
 La app avisa cuando sale una versión nueva y se actualiza desde dentro, sin perder tu biblioteca. Antes de instalarla comprueba que viene firmada por Baja’o. Las versiones anteriores a la 3.5.0 no traen esta función: instala encima la de esta página.
 
-## Última versión: 3.6.0
+## Última versión: 3.8.0
 
 Publicada el 23 de diciembre de 2026 para Windows y Android.
 
-- La entrada ya no se traba y estrena fondo.
-- Estabilizar ya no daña los videos quietos.
-- Nitidez arreglada en los perfiles Cine y Anime.
-- En Windows, el escalado gasta menos memoria.
-- En Android, si algo falla, la app se recupera sola.
+- El Escalado se ve mejor y te recomienda ajustes para cada video. En Windows, además, tarda menos.
+- Convertir ya no toca la imagen si el formato de salida la admite.
+- Tu cuenta, tus cookies y tu historial se guardan cifrados.
+- En Windows, nuevo instalador y barra del color de tu tema.
