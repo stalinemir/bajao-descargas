@@ -12,7 +12,7 @@ Estudio multimedia dominicano para descargar desde enlaces, convertir, editar y 
 | **Android** | **[Descargar para Android](https://web.bajao.workers.dev/descargar/android)** | Android 8 o más nuevo, de 64 bits, y 1 GB libre |
 | **Sin instalar** | [Abrir Baja’o web](https://web.bajao.workers.dev/app/) | Un navegador, con menos funciones que la app |
 
-Los dos botones bajan siempre [la última versión](#última-versión-380), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
+Los dos botones bajan siempre [la última versión](#última-versión-381), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
 
 ### En Windows
 
@@ -33,9 +33,14 @@ En un Samsung que no deje instalarla, entra en Ajustes, **Seguridad y privacidad
 
 La app avisa cuando sale una versión nueva y se actualiza desde dentro, sin perder tu biblioteca. Antes de instalarla comprueba que viene firmada por Baja’o. Las versiones anteriores a la 3.5.0 no traen esta función: instala encima la de esta página.
 
-## Última versión: 3.8.0
+## Última versión: 3.8.1
 
 Publicada el 23 de diciembre de 2026 para Windows y Android.
+
+- YouTube en 4K: si solo llega hasta 1080p, la app vuelve a pedir la calidad máxima.
+- Si una calidad no se puede leer, la app te explica por qué.
+
+### Lo que trajo la 3.8.0
 
 - El Escalado se ve mejor y te recomienda ajustes para cada video. En Windows, además, tarda menos.
 - Convertir ya no toca la imagen si el formato de salida la admite.
