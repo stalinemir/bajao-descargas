@@ -12,7 +12,7 @@ Estudio multimedia dominicano para descargar desde enlaces, convertir, editar y 
 | **Android** | **[Descargar para Android](https://web.bajao.workers.dev/descargar/android)** | Android 8 o más nuevo, de 64 bits, y 1 GB libre |
 | **Sin instalar** | [Abrir Baja’o web](https://web.bajao.workers.dev/app/) | Un navegador, con menos funciones que la app |
 
-Los dos botones bajan siempre [la última versión](#última-versión-392), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
+Los dos botones bajan siempre [la última versión](#última-versión-393), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
 
 ### En Windows
 
@@ -33,9 +33,16 @@ En un Samsung que no deje instalarla, entra en Ajustes, **Seguridad y privacidad
 
 La app avisa cuando sale una versión nueva y se actualiza desde dentro, sin perder tu biblioteca. Antes de instalarla comprueba que viene firmada por Baja’o. Las versiones anteriores a la 3.5.0 no traen esta función: instala encima la de esta página.
 
-## Última versión: 3.9.2
+## Última versión: 3.9.3
 
 Publicada el 26 de diciembre de 2026 para Windows y Android.
+
+- El Escalado ya acepta videos de 10 bits, GIF, DVD y grabaciones de pantalla. En Android tampoco falla ya con H.265 ni al estabilizar.
+- Los FPS con IA van más rápido en Windows y llegan a Android.
+- El avance de cada trabajo se ve con decimales.
+- El aviso de una versión nueva sale antes al abrir.
+
+### Lo que trajo la 3.9.2
 
 - Escalar y convertir, hasta en 8K, ya no se frena por falta de memoria.
 - Si la memoria se acaba, el trabajo se repite solo y gasta menos.
