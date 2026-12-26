@@ -12,7 +12,7 @@ Estudio multimedia dominicano para descargar desde enlaces, convertir, editar y 
 | **Android** | **[Descargar para Android](https://web.bajao.workers.dev/descargar/android)** | Android 8 o más nuevo, de 64 bits, y 1 GB libre |
 | **Sin instalar** | [Abrir Baja’o web](https://web.bajao.workers.dev/app/) | Un navegador, con menos funciones que la app |
 
-Los dos botones bajan siempre [la última versión](#última-versión-390), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
+Los dos botones bajan siempre [la última versión](#última-versión-391), los mismos archivos que ofrece [la página de Baja’o](https://web.bajao.workers.dev).
 
 ### En Windows
 
@@ -33,9 +33,14 @@ En un Samsung que no deje instalarla, entra en Ajustes, **Seguridad y privacidad
 
 La app avisa cuando sale una versión nueva y se actualiza desde dentro, sin perder tu biblioteca. Antes de instalarla comprueba que viene firmada por Baja’o. Las versiones anteriores a la 3.5.0 no traen esta función: instala encima la de esta página.
 
-## Última versión: 3.9.0
+## Última versión: 3.9.1
 
 Publicada el 26 de diciembre de 2026 para Windows y Android.
+
+- Los videos de YouTube para mayores de edad vuelven a abrir.
+- Al descargar, YouTube pide menos veces comprobar que no eres un robot.
+
+### Lo que trajo la 3.9.0
 
 - El 4K de YouTube sale a la primera más veces, y más rápido.
 - Un escalado largo sigue por donde iba si lo pausas o cierras.
